@@ -196,7 +196,7 @@ services:
   # Sesi WhatsApp di volume gowa_data — SENGAJA tidak ikut backup (K4): sesi = kunci akun WhatsApp bisnis; server hilang → scan QR ulang.
   # Tidak memakai env_file: hanya variabel di bawah yang sampai ke GOWA (tak memegang rahasia DB/JWT/PII; SEC-10).
   gowa:
-    image: aldinokemal2104/go-whatsapp-web-multidevice:v9.9.0@sha256:8a668eee5b4e41cd636f53cc5f2e6e566a0c2670960bb6162fc662e6dc33e7ad
+    image: aldinokemal2104/go-whatsapp-web-multidevice:v9.12.0@sha256:8169b5ae308ef44bebd1c19ca869049e9862512a9e3cc0b451eedc76e43ad62e
     restart: unless-stopped
     command: ["rest"]
     environment:
